@@ -2,6 +2,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// function to compare the finish time of activities
 bool compare(const vector<int> &a, const vector<int> &b)
 {
 
