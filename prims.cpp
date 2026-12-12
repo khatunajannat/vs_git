@@ -57,8 +57,8 @@ vector<vector<int>> generateDenseGraph(int V)
 // actual Prim's algorithm implementation
 int Prim(int V, vector<vector<int>> &graph, int root = 0)
 {
-    vector<int> weight(V, INT_MAX);
-    vector<bool> inMST(V, false);
+    vector<int> weight(V, INT_MAX); // vector to store the minimum weight edge for each vertex
+    vector<bool> inMST(V, false);   // vector to track vertices included in the MST
     weight[root] = 0;
     int mstWeight = 0;
     for (int count = 0; count < V; count++)
