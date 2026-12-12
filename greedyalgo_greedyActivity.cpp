@@ -1,3 +1,4 @@
+// geedy algorithm for activity selection problem
 #include <bits/stdc++.h>
 using namespace std;
 
