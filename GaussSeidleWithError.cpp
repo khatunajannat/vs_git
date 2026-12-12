@@ -67,7 +67,7 @@ int main()
             cin >> a[i][j];
         }
     }
-
+    // loop to take input for vector b
     for (int i = 0; i < n; i++)
     {
 
