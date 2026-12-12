@@ -33,6 +33,7 @@ void gaussSeidle()
                     sum += a[i][j] * x[j];
                 }
             }
+            // calculating the new value of x[i] using the formula
             x[i] = (b[i] - sum) / a[i][i];
             double err = abs(x[i] - prev);
             if (err > max_err)
