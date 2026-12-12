@@ -16,7 +16,7 @@ int activitySelection(vector<int> &start, vector<int> &finish)
   for (int i = 0; i < start.size(); i++)
   {
 
-    arr.push_back({start[i], finish[i]});
+    arr.push_back({start[i], finish[i]}); // pushing the start and finish time of activities in a 2D vector
   }
 
   sort(arr.begin(), arr.end(), compare);
