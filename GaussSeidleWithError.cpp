@@ -22,8 +22,9 @@ void gaussSeidle()
         cout << "Iteration: " << iter;
         for (int i = 0; i < n; i++)
         {
-            //initial sum is zero so that we can add next
+            // initial sum is zero so that we can add next
             sum = 0;
+            // storing the previous value of x[i] to calculate the error
             prev = x[i];
             for (int j = 0; j < n; j++)
             {
